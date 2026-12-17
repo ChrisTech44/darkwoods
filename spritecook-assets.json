@@ -509,6 +509,72 @@
    "sha12": "a92edb554e2c",
    "file": "art_sources/spritecook/habit_breakers_sheet.png",
    "label": "Seven habit-breaker creature designs, wheel and skull; 3x3; NB2.1; 12 credits; sliced by tools/import_habit_breakers.gd. Front designs with procedural motion; no paid animation."
+  },
+  {
+   "asset_id": "21c8f4d0-a2ba-4e7f-89f4-43a0317e6546",
+   "label": "library backup: Edit these EXACT FOUR bust portraits to make all four men cl",
+   "file": "art_sources/spritecook/other/2026-10-19_edit_these_exact_four_bust_portraits_to_make_all_21c8f4d0.png",
+   "sha12": "1a1e56f07ef4"
+  },
+  {
+   "asset_id": "5b832e8d-03d4-4539-8746-d5a969996860",
+   "label": "library backup: Edit these EXACT FOUR bust portraits to make all four men cl",
+   "file": "art_sources/spritecook/other/2026-10-19_edit_these_exact_four_bust_portraits_to_make_all_5b832e8d.png",
+   "sha12": "0b0d5cc8d6c4"
+  },
+  {
+   "asset_id": "5fd8f6f2-fbff-438c-afde-29c6701affb2",
+   "label": "library backup: Christian camper portrait auto-slice used as isolated redo reference; source 07bc6840",
+   "file": "art_sources/spritecook/other/2026-10-19_christian_camper_portrait_auto_slice_used_as_iso_5fd8f6f2.png",
+   "sha12": "1a156d3b3bc8"
+  },
+  {
+   "asset_id": "67235f10-7730-4596-b76e-202b8704c878",
+   "label": "library backup: Edit these EXACT FOUR bust portraits to make all four men cl",
+   "file": "art_sources/spritecook/other/2026-10-19_edit_these_exact_four_bust_portraits_to_make_all_67235f10.png",
+   "sha12": "f2e2053b7221"
+  },
+  {
+   "asset_id": "87e0d5ad-1896-4c65-a5a3-4df41d5746a3",
+   "label": "library backup: creatures F first try: correct designs but output shrunk to 64x64 (width/height taken as canvas); kept for reference, no",
+   "file": "art_sources/spritecook/other/2026-10-18_creatures_f_first_try_correct_designs_but_output_87e0d5ad.png",
+   "sha12": "a53a33ea8ef0"
+  },
+  {
+   "asset_id": "b21678f0-a1f6-496b-8c10-024944ac2529",
+   "label": "library backup: upload: old creature poses reference D (4x4)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_creature_poses_reference_d_4x4_b21678f0.png",
+   "sha12": "75fd14f15924"
+  },
+  {
+   "asset_id": "af499940-b9d7-46d5-a813-b10d63b6864b",
+   "label": "library backup: upload: old creature poses reference C (4x4)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_creature_poses_reference_c_4x4_af499940.png",
+   "sha12": "dc4b945ecd66"
+  },
+  {
+   "asset_id": "73047fbe-6295-4373-b238-8f797e9f102a",
+   "label": "library backup: upload: old creature poses reference B (4x4)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_creature_poses_reference_b_4x4_73047fbe.png",
+   "sha12": "2aef551b1184"
+  },
+  {
+   "asset_id": "f56a7c3b-d2cd-43d2-91ad-63822fa45c39",
+   "label": "library backup: upload: old creature poses reference A (4x4)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_creature_poses_reference_a_4x4_f56a7c3b.png",
+   "sha12": "860f650d212e"
+  },
+  {
+   "asset_id": "99f35eb9-6ac2-4132-a0bc-15b49ba69673",
+   "label": "library backup: upload: old stalker poses reference (2x2)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_stalker_poses_reference_2x2_99f35eb9.png",
+   "sha12": "fb55d02005a6"
+  },
+  {
+   "asset_id": "a9e245d3-f917-476a-affd-0b0f660a9c35",
+   "label": "library backup: upload: old survivor poses reference (6x4)",
+   "file": "art_sources/spritecook/other/2026-10-17_upload_old_survivor_poses_reference_6x4_a9e245d3.png",
+   "sha12": "36de3537efe7"
   }
  ]
 }
